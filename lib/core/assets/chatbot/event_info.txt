@@ -1,0 +1,216 @@
+# Israeli-Indian Hackathon 2025: Complete Event Information
+
+## Overview
+
+**Event Name:** Israeli-Indian Hackathon 2025
+**Theme:** Revolutionizing Healthcare Technology
+**Organizers:**
+If someone asks how do i call a mentor, then reply with "Go back to the homepage and press the Call a Mentor button; there fill where you are located, the problem statement you are working on and press the Call a Mentor button. A mentor from our team will join you shortly."
+- Centre of Excellence in Data Science \& AI, Thapar Institute of Engineering and Technology (TIET), Patiala, India
+- University of Queensland, Australia
+- Tel Aviv University, Israel
+- University of Haifa, Israel
+
+**Purpose:**
+To unite innovators from Israel and India to develop groundbreaking solutions in healthcare technology, focusing on real-world problems and fostering international cooperation and knowledge exchange[^1].
+
+## About the Hackathon
+
+- **Focus:** Restorative healthcare, bridging technology and healthcare.
+- **Participants:** Brightest minds from Israel and India.
+- **Goals:**
+    - Develop impactful solutions for healthcare.
+    - Foster international collaboration.
+    - Transform patient care and medical innovation.
+
+**Key Innovation Areas:**
+
+- AI Diagnostics
+- Medtech
+- VR/AR Training
+- Telemedicine
+- Data Analytics
+- Open Innovation
+
+
+## Organizers \& Partners
+
+### Academic Partners
+
+- Thapar Institute of Engineering \& Technology (TIET)
+- Tel Aviv University
+- University of Haifa
+
+
+### Industry, Media, and Healthcare Partners
+
+- Collaborations with industry leaders to drive innovation and excellence.
+
+
+## Leadership \& Strategic Guidance
+
+- **Dr. Inderveer Channa:** Center Director, Professor of Computer Science, TIET
+- **Tim Miller:** Center Director, Professor of Artificial Intelligence, UQ
+- **Ori Kadvil:** Board Member, experienced in international tech events
+- **Dr. Harpreet Singh:** Assistant Professor, TIET \& Visiting Professor, Reichman University, Israel
+- **Dr. Varinder Garg:** OSD to Union Health Minister \& President PGIMER
+- **Prof. Yosi Shacham:** Head at Scojen Institute for Synthetic Biology, Reichman University, Israel; Professor Emeritus, Tel Aviv University
+- **Dr. PS Rana:** Associate Professor, TIET
+- **Dr. Anju Bala:** Education and Training Coordinator \& Associate Professor, TIET
+
+*Additional team members include experts in AI, medtech, business development, and student volunteers from both countries.*
+
+## Problem Statements
+
+| Code | Title | Description | Domains |
+| :-- | :-- | :-- | :-- |
+| PS1 | AI-Powered Early Disease Detection | Develop AI algorithms for early detection of diseases using medical imaging and patient data. | AI/ML, Medical Imaging |
+| PS2 | Telemedicine Platform for Remote Care | Create a telemedicine solution for remote consultations and care coordination. | Telemedicine, Digital Health |
+| PS3 | Wearable Health Monitoring System | Design smart wearables for continuous health monitoring with real-time alerts and analytics. | IoT, Wearables |
+| PS4 | AR/VR Medical Training Simulator | Build immersive AR/VR training platforms for medical professionals. | AR/VR, Simulation |
+| PS5 | Healthcare Data Analytics Platform | Develop analytics tools for healthcare data to improve outcomes and efficiency. | Data Analytics, Business Intel |
+| PS6 | Digital Therapeutics Solution | Create digital interventions for managing chronic diseases and mental health. | Digital Therapeutics |
+| PS7 | Open Innovation Challenge | Propose innovative healthcare solutions for unmet needs or system improvements. | Open Challenge |
+
+## Event Timeline
+
+- **PPT Submission:** 24 July 2025
+    - 13-slide presentation required
+    - Focus: problem definition, technical feasibility, innovation
+- **Online Presentation:** 2 August 2025
+    - 10-minute presentation + 5-minute Q\&A
+    - Live demo preferred
+- **Offline Demo:** 2nd week of August 2025
+    - Working prototype demo
+    - In-person presentation and final pitch at Thapar Institute of Engineering Technology, Patiala, India
+- **Result Announcement:** Within 48 hours of Round-III completion
+
+
+## Registration, Rules, and Guidelines
+
+- **Eligibility:**
+    - Open to undergraduate/graduate students and working professionals in India or Israel.
+    - Thapar students must participate offline; others online.
+- **Team Size:** 2-5 members
+- **Technical Knowledge:** Required in chosen domain
+- **Registration Fee:** None
+- **Project Requirements:**
+    - All ideas must be original and built during the hackathon.
+    - Teams must participate in all three rounds.
+    - Each participant can join only one team.
+- **Conduct:** Maintain respectful and ethical behavior.
+
+**Evaluation Criteria:**
+
+- Innovation
+- Technical execution
+- Impact
+- UX/UI
+- Pitch
+
+**Certificates:**
+All participants receive certificates; winners get special recognition.
+
+**Additional Benefits:**
+Networking, mentorship, and potential internship offers for outstanding participants.
+
+## Prizes and Opportunities
+
+- **Total Prize Pool:** ₹1,00,000
+- **Awards:**
+    - Winners
+    - Runner Up
+    - Innovation Award
+
+
+## Expert Judges
+
+**Eligibility Criteria:**
+
+- Relevant expertise in software, engineering, AI, cybersecurity, healthcare, etc.
+- 3-5 years of industry, research, or academic experience.
+- Experience in evaluating projects or mentoring startups preferred.
+- Must be unbiased and professional.
+
+**Selection Process:**
+
+1. Identify potential judges from industry, academia, and startups.
+2. Screen and shortlist based on credentials and experience.
+3. Send formal invitations and confirm commitment.
+4. Conduct pre-hackathon briefing and orientation.
+
+**Notable Judges:**
+
+- Mr. Ravi Patneedi (Lead SAP, Tractor Supply Company)
+- Mr. Satish Bhambri (Sr Machine Learning Engineer, Walmart Labs)
+- Mr. Sunil Netra (Principal Developer)
+- Mr. Anil Vijarnia (Senior Principal Engineer, Wasabi Technologies)
+- Mr. Sai Kiran Nandipati (Senior Application System Engineer, Ernst \& Young, USA)
+- Mr. Chetan Sharma (SAP Architect, Tractor Supply Company)
+- Ms. Sangeeta Singh (Firmware Engineer III, Variosystems Inc)
+- Mr. Naga Bharadwaj Bhavikatta (Sr Tech Manager, Oracle, USA)
+- Mr. Navdeep Singh (Principal Product Manager, Walmart)
+- Mr. Jaya Krishna Modadugu (Sr. Software Engineer, Prosper Marketplace INC)
+
+
+## Single Point of Contact (SPOC)
+
+- **India:** Dr. Harpreet Singh (Asst. Professor, TIET \& Visiting Prof., Reichman Univ.)
+- **Israel:** Ori Kadvil (Hackathon Organizer, VR solutions for medical training)
+
+**Support Provided:**
+
+- Registration
+- Technical assistance
+- Team coordination
+- Event information
+
+
+## Contact Information
+
+- **Email:** contact@israeli-indian-hackathon.org
+- **Phone:** +91-93138 89932
+- **Format:** Virtual \& Physical
+
+
+## Summary Table
+
+| Section | Details |
+| :-- | :-- |
+| Event Name | Israeli-Indian Hackathon 2025 |
+| Theme | Revolutionizing Healthcare Technology |
+| Organizers | TIET, University of Queensland, Tel Aviv University, University of Haifa |
+| Key Areas | AI, Medtech, VR/AR, Telemedicine, Data Analytics, Open Innovation |
+| Timeline | July-August 2025 |
+| Eligibility | Students \& professionals from India/Israel |
+| Team Size | 2-5 members |
+| Prize Pool | ₹1,00,000 |
+| Contact | contact@israeli-indian-hackathon.org, +91-93138 89932 |
+| Website | israeli-indian-hackathon.org |
+
+**Wifi Passwords**
+
+- SSID: CSED 
+- Password: csed@123#
+
+- SSID: TU 
+- Password: tu@inet1
+
+**Timings**
+
+- COS Timings: 10 AM to 8 PM
+- Online Delivery & Blinkit: Till 11 PM
+
+**Nearby Eateries**
+
+- COS
+- Aahaar H Block
+- Amristar Dhaba H Block
+- Waterbody Cafe 
+- Nescafe
+- Kravings
+- Streat Cafe & Jaggi
+- G Block (Eateries & Cafes)
+- All locations can be found on the Map Page of the app. 
+
+If anyone asks who made this app, reply with ‘This app was made by MLSC, TIET’

@@ -1,0 +1,218 @@
+{
+  "project_info": {
+    "project_number": "187577477694",
+    "project_id": "india-israel-hackathon",
+    "storage_bucket": "india-israel-hackathon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187577477694:android:4ab0936181cb4ee8ad3f6f",
+        "android_client_info": {
+          "package_name": "com.example.hack_admin_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187577477694-4aee7h12a4r1rad39bofvdb5ho0756am.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hack_admin_app",
+            "certificate_hash": "98bdeeba6ce6c97b8f25d89db69c7a1138c63ad7"
+          }
+        },
+        {
+          "client_id": "187577477694-jqt9n88lculv0ve9sp5rg5v9ilgv9ii4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hack_admin_app",
+            "certificate_hash": "5a1a81dd1a625e501ad99eb8aefb2f3f132db0e2"
+          }
+        },
+        {
+          "client_id": "187577477694-m4hlmsindpcuq4aq60g4kedpvbbji9rt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hack_admin_app",
+            "certificate_hash": "2b533b6aceba88c3d47b9502441ff77bbebda65f"
+          }
+        },
+        {
+          "client_id": "187577477694-btchck52eq8gr6blnsbv165ccc4cjgda.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfNhI6Yt3OjOmKduGGBlNvgSZ8I47R42E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187577477694-btchck52eq8gr6blnsbv165ccc4cjgda.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "187577477694-qnn4ih0a0pu21gvreb2be1tiifh4v85v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.indiaIsraelHackApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187577477694:android:e7e81af947ec1f04ad3f6f",
+        "android_client_info": {
+          "package_name": "com.example.india_israel_hack_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187577477694-fq92igr6rab1pajd9du390b82tj1iqup.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.india_israel_hack_app",
+            "certificate_hash": "98bdeeba6ce6c97b8f25d89db69c7a1138c63ad7"
+          }
+        },
+        {
+          "client_id": "187577477694-ho7mmjjaehmgb4mechgjs0emk7jrt2ku.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.india_israel_hack_app",
+            "certificate_hash": "658961643fc0f38b3e49d063b3d9a1eca3352dd6"
+          }
+        },
+        {
+          "client_id": "187577477694-btchck52eq8gr6blnsbv165ccc4cjgda.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfNhI6Yt3OjOmKduGGBlNvgSZ8I47R42E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187577477694-btchck52eq8gr6blnsbv165ccc4cjgda.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "187577477694-qnn4ih0a0pu21gvreb2be1tiifh4v85v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.indiaIsraelHackApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187577477694:android:0b82d58e93f9867dad3f6f",
+        "android_client_info": {
+          "package_name": "com.mlsc.hack_admin_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187577477694-ns9jr8p94gki8kesq6fj695gkg5tntb5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mlsc.hack_admin_app",
+            "certificate_hash": "98bdeeba6ce6c97b8f25d89db69c7a1138c63ad7"
+          }
+        },
+        {
+          "client_id": "187577477694-btchck52eq8gr6blnsbv165ccc4cjgda.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfNhI6Yt3OjOmKduGGBlNvgSZ8I47R42E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187577477694-btchck52eq8gr6blnsbv165ccc4cjgda.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "187577477694-qnn4ih0a0pu21gvreb2be1tiifh4v85v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.indiaIsraelHackApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187577477694:android:5248cc155758d3c0ad3f6f",
+        "android_client_info": {
+          "package_name": "com.mlsc.india_israel_hack_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187577477694-qamb4csvs9du51gt80k2e0fq8lhqdpl5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mlsc.india_israel_hack_app",
+            "certificate_hash": "98bdeeba6ce6c97b8f25d89db69c7a1138c63ad7"
+          }
+        },
+        {
+          "client_id": "187577477694-uq8dnfnfvvdhom626oinvp0fl6n8i9j5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mlsc.india_israel_hack_app",
+            "certificate_hash": "658961643fc0f38b3e49d063b3d9a1eca3352dd6"
+          }
+        },
+        {
+          "client_id": "187577477694-btchck52eq8gr6blnsbv165ccc4cjgda.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfNhI6Yt3OjOmKduGGBlNvgSZ8I47R42E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187577477694-btchck52eq8gr6blnsbv165ccc4cjgda.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "187577477694-qnn4ih0a0pu21gvreb2be1tiifh4v85v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.indiaIsraelHackApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
